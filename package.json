@@ -3,11 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "npx @tailwindcss/cli -i ./src/style/input.css -o ./src/style/output.css --watch",
-    "build": "npx @tailwindcss/cli -i ./src/style/input.css -o ./src/style/output.css --minify"
-  },
+"scripts": {
+  "dev": "npx @tailwindcss/cli -i ./src/style/input.css -o ./src/style/output.css --watch",
+  "build": "npx @tailwindcss/cli -i ./src/style/input.css -o ./public/style/output.css --minify"
+},
   "keywords": [],
   "author": "Juan Pablo Delgado",
   "license": "ISC",
